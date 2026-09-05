@@ -1,0 +1,11 @@
+{
+  "revision": "a92264a36fac655c1f128185e5c2f579164f3b80",
+  "names": [
+    "default",
+    "expand_vars",
+    "posix_escape",
+    "slugify",
+    "split",
+    "truncate"
+  ]
+}

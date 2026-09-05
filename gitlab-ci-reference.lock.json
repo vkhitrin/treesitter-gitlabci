@@ -1,0 +1,83 @@
+{
+  "lockfileVersion": 1,
+  "retrieved": "2026-12-18",
+  "revision": "a92264a36fac655c1f128185e5c2f579164f3b80",
+  "sources": [
+    {
+      "path": "app/assets/javascripts/editor/schema/ci.json",
+      "sha256": "3f18393fb47a450cef45328f9d7dbd080066738cc19ff77bfb3e00ff4211bca8"
+    },
+    {
+      "path": "doc/ci/inputs/_index.md",
+      "sha256": "a8e83bc9e096ec213aa792ba98255db308270bf9c207bef50541f6751d31436e"
+    },
+    {
+      "path": "doc/ci/jobs/job_rules.md",
+      "sha256": "987aff4dbbf1cf4e5d2d6e380201d26ec3088ac15d479fdf7a33b0f03bc01b33"
+    },
+    {
+      "path": "doc/ci/runners/configure_runners.md",
+      "sha256": "b781e649c85d0b9e17d34fbec5c7b20f7ab1b8b97152d1ca55ea38963a3fd484"
+    },
+    {
+      "path": "doc/ci/variables/predefined_variables.md",
+      "sha256": "a9a45ca2e489be5b28a6f2390390c5a88f4039917666a9ebae8c966bb6ee11f5"
+    },
+    {
+      "path": "doc/ci/yaml/_index.md",
+      "sha256": "fdf0239d23bff6c66e94e5d8414bda21d100fea970bc96108ceaefe19a9858a4"
+    },
+    {
+      "path": "doc/ci/yaml/artifacts_reports.md",
+      "sha256": "4c74d7dccebd702cc78313b2051a1316793f481b0c5c35a70b4bd19dea3de8fa"
+    },
+    {
+      "path": "doc/ci/yaml/deprecated_keywords.md",
+      "sha256": "56a404054263fa6df013e3e23dcefaa50e225802702db8e47c9afbe853c500ab"
+    },
+    {
+      "path": "doc/ci/yaml/expressions.md",
+      "sha256": "9b4b5b95364d4d50bd4f645d3b445d2fabe9b133779531e47dfa3f939e5f19bc"
+    },
+    {
+      "path": "doc/ci/yaml/includes.md",
+      "sha256": "0ccd96d9c593e29c7f20b34e4f60e432001b7968ee5717095702c0615e4a3aaf"
+    },
+    {
+      "path": "doc/ci/yaml/lint.md",
+      "sha256": "2892685bbca682239ac5effded059adf8006820abf80755057bc5e2ec60c7e41"
+    },
+    {
+      "path": "doc/ci/yaml/matrix_expressions.md",
+      "sha256": "2e092d18befdb197b84f462de8ccbab53068bf56be3daedbc117442f19463f42"
+    },
+    {
+      "path": "doc/ci/yaml/needs.md",
+      "sha256": "784d7beb1c1f8b64d9a140ab800d8c7f05b8c0289c2a25b0723c1a8dee7feb45"
+    },
+    {
+      "path": "doc/ci/yaml/script_troubleshooting.md",
+      "sha256": "0e56ab4ee709f40b3393af550e6b3d304850d1a30785e03b27fb63366f6d7cbd"
+    },
+    {
+      "path": "doc/ci/yaml/script.md",
+      "sha256": "b05ebda112e9bc03bff9e635381dcdaf9a5c19d26909b5b7ea2943d4db4b0418"
+    },
+    {
+      "path": "doc/ci/yaml/signing_examples.md",
+      "sha256": "5c3736c3b9e9563d1db904ef33f2c46bc7a3b1636920c4750ce0a89cf011c3d5"
+    },
+    {
+      "path": "doc/ci/yaml/signing_self_hosted.md",
+      "sha256": "60fdb0c4b5aa6c4ee38c0b6af56a9d8ea6069b18ba71a312349d57e6f22cdd80"
+    },
+    {
+      "path": "doc/ci/yaml/workflow.md",
+      "sha256": "00845002c417e3e4719b87b06f0956d06ddd9589d637054a9e7cdc1b8561655f"
+    },
+    {
+      "path": "doc/ci/yaml/yaml_optimization.md",
+      "sha256": "2ea19b25756ddd0852971fab833e104113f5feda8d64ff8af5a9583df7146978"
+    }
+  ]
+}

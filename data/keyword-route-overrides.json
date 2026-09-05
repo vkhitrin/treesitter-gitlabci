@@ -1,0 +1,6 @@
+[
+  {
+    "route": ["*", "needs", "pipeline"],
+    "reason": "The needs:pipeline reference documents a mapping form that mirrors upstream pipeline status, but the CI JSON schema accepts needs only as a list."
+  }
+]
